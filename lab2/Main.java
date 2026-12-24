@@ -5,9 +5,9 @@ import static java.lang.Integer.parseInt;
 public class Main {
     private static final Scanner input = new Scanner(System.in);
 
-    static String read(String prompt) {
+    static String read(String text) {
         while (true) {
-            System.out.println(prompt);
+            System.out.println(text);
             if (!input.hasNextLine()) {
                 throw new NoSuchElementException();
             }
@@ -19,10 +19,10 @@ public class Main {
         }
     }
 
-    static int number(String prompt) {
+    static int number(String text) {
         while (true) {
             try {
-                return parseInt(read(prompt));
+                return parseInt(read(text));
             } catch (NumberFormatException error) {
                 System.out.println("Введите целое число");
             }
